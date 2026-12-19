@@ -1,0 +1,6 @@
+{
+  "name": "CashNova",
+  "description": "Professional Black+White platform with user dashboard, wallet, Paytm Business payment integration, admin panel, and support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
